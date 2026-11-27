@@ -7,7 +7,7 @@
 <h2>About</h2>
 
 <p>
-  I'm a full stack developer with 1.5+ years of experience building production web applications.
+  I'm a full stack developer with 2 years of experience building production web applications.
   I work across the whole stack: React on the front end, Node.js and Express APIs behind it,
   PostgreSQL for data, and Linux for deployment.
 </p>
